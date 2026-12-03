@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-02",
+  "capturedAt": "2026-12-03",
   "officialRef": "main",
-  "docsTreeSha": "5d8c458690f8956f06169f5c0e86c1e21fe72119",
+  "docsTreeSha": "fc5ab8eb8466df650614aba27e0516d52c20212e",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -857,8 +857,8 @@
       "section": "news",
       "kind": "official",
       "officialPath": "docs-mintlify/news.mdx",
-      "size": 6771,
-      "lastSeenSha": "e3d16b1a6f83b6851f17101e311aad27c6ecdea9",
+      "size": 7080,
+      "lastSeenSha": "046f99e042f0c56af1c49d31a8bcb306a2e2ef27",
       "translatedAtSha": "7a0b9112eb962db48e713da5ff424eeaed557fb0",
       "contentSha": "0c13bc86d2f1b70c",
       "webPath": "/docs/news",
@@ -1421,8 +1421,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/jobs/stream.mdx",
-      "size": 1330,
-      "lastSeenSha": "f2d66f591dac0ed5eb4a34dd43bb988dbedb0844",
+      "size": 1635,
+      "lastSeenSha": "539b4f6a455109c03d788da3663afd32d58341a4",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/jobs/stream",
@@ -1553,8 +1553,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/sandboxes/pre-integrated-sandboxes.mdx",
-      "size": 10341,
-      "lastSeenSha": "b1aac90a715bafb72706f0f89632b48185acdae8",
+      "size": 10462,
+      "lastSeenSha": "c7779478d36a869beb2c16920b3db96c1aac023f",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/sandboxes/pre-integrated-sandboxes",
@@ -1823,6 +1823,18 @@
       "contentSha": null,
       "webPath": "/docs/harbor-hub/mcp",
       "officialUrl": "https://docs.harborframework.com/harbor-hub/mcp"
+    },
+    {
+      "slug": "jobs/record-and-replay",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs-mintlify/jobs/record-and-replay.mdx",
+      "size": 2524,
+      "lastSeenSha": "54d0ebd815ba4404cf09ad45fd0f6f88739ff974",
+      "translatedAtSha": null,
+      "contentSha": null,
+      "webPath": "/docs/jobs/record-and-replay",
+      "officialUrl": "https://docs.harborframework.com/jobs/record-and-replay"
     }
   ],
   "releases": []
