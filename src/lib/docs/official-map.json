@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-03",
+  "capturedAt": "2026-12-04",
   "officialRef": "main",
-  "docsTreeSha": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "docsTreeSha": "e4f44eea8e64182bc86172d081b8e7269bfefad1",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -929,8 +929,8 @@
       "section": "news",
       "kind": "official",
       "officialPath": "docs-mintlify/changelog.mdx",
-      "size": 10897,
-      "lastSeenSha": "69a20d7004d8c58d93c209ef06a4f075d9907819",
+      "size": 14710,
+      "lastSeenSha": "bac160d404e923c9211110fefc764f880eaaa89d",
       "translatedAtSha": "0c34a0d2cb558a66bc47b934a22fe5cd73a46e86",
       "contentSha": "6ddc1b40e167734b",
       "webPath": "/docs/changelog",
