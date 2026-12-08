@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-07",
+  "capturedAt": "2026-12-08",
   "officialRef": "main",
-  "docsTreeSha": "88861296dea0a2271f063ccf2fb219b94c2fe284",
+  "docsTreeSha": "0a8ad5ef6fc5a84399074439dd169d8c24129a22",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -1217,8 +1217,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/hosted-harbor/cli.mdx",
-      "size": 16323,
-      "lastSeenSha": "42347e8e605f35184c620d987a4aba11241077ca",
+      "size": 16818,
+      "lastSeenSha": "d7fac9289c296aba9fe832fbaf164acd1574ddab",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/hosted-harbor/cli",
@@ -1805,8 +1805,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/harbor-serve/api-server.mdx",
-      "size": 12387,
-      "lastSeenSha": "836d537c6788ea19ca3887138d86ac3b32ab2c97",
+      "size": 12509,
+      "lastSeenSha": "1ef45aeed625bf5b060c1fa23d871f5da2403df0",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/harbor-serve/api-server",
@@ -1829,12 +1829,24 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/jobs/record-and-replay.mdx",
-      "size": 2524,
-      "lastSeenSha": "54d0ebd815ba4404cf09ad45fd0f6f88739ff974",
+      "size": 2542,
+      "lastSeenSha": "980cc929d888e8307c812b32e4c8d88b94781328",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/jobs/record-and-replay",
       "officialUrl": "https://docs.harborframework.com/jobs/record-and-replay"
+    },
+    {
+      "slug": "harbor-serve/relay-server",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs-mintlify/harbor-serve/relay-server.mdx",
+      "size": 5996,
+      "lastSeenSha": "0606c3fd59d65f3993bb6e459f64aefa1d80ece9",
+      "translatedAtSha": null,
+      "contentSha": null,
+      "webPath": "/docs/harbor-serve/relay-server",
+      "officialUrl": "https://docs.harborframework.com/harbor-serve/relay-server"
     }
   ],
   "releases": []
