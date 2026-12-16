@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-15",
+  "capturedAt": "2026-12-16",
   "officialRef": "main",
-  "docsTreeSha": "9144af2ee8e664eb444a4faef77991afc44e713f",
+  "docsTreeSha": "3fec2719c2e0e4270e55d771df5898557eeba9c0",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -857,8 +857,8 @@
       "section": "news",
       "kind": "official",
       "officialPath": "docs-mintlify/news.mdx",
-      "size": 7080,
-      "lastSeenSha": "046f99e042f0c56af1c49d31a8bcb306a2e2ef27",
+      "size": 7266,
+      "lastSeenSha": "fa30c0dea334c42bf1af52abdaa121af8e6d8730",
       "translatedAtSha": "7a0b9112eb962db48e713da5ff424eeaed557fb0",
       "contentSha": "0c13bc86d2f1b70c",
       "webPath": "/docs/news",
@@ -1145,8 +1145,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/harbor-hub/leaderboards.mdx",
-      "size": 12654,
-      "lastSeenSha": "0f586a91f0176dee5f8d412ac471c85bbe6f89c9",
+      "size": 13913,
+      "lastSeenSha": "e300199acf4aa3cabfb94f621f7529e1654054c2",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/harbor-hub/leaderboards",
