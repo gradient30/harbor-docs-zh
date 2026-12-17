@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-16",
+  "capturedAt": "2026-12-17",
   "officialRef": "main",
-  "docsTreeSha": "3fec2719c2e0e4270e55d771df5898557eeba9c0",
+  "docsTreeSha": "0520dd80f3e3a184adffdc0ca6912777849ec93c",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -1181,8 +1181,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/harbor-hub/upload.mdx",
-      "size": 1614,
-      "lastSeenSha": "c332b04c83df53290502b480e156f6f41b5e0dd4",
+      "size": 1654,
+      "lastSeenSha": "a084eff54348f704f6b2d202fd379a7fad74b2dc",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/harbor-hub/upload",
@@ -1469,8 +1469,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/results/view-job-results.mdx",
-      "size": 3947,
-      "lastSeenSha": "2d1ae1b5428af6f088c3c3a60c64209ff2d14ee8",
+      "size": 7367,
+      "lastSeenSha": "891eeeca3a50f46a18f17c593a8562a69df57323",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/results/view-job-results",
@@ -1859,6 +1859,18 @@
       "contentSha": null,
       "webPath": "/docs/hosted-harbor/relay-inference",
       "officialUrl": "https://docs.harborframework.com/hosted-harbor/relay-inference"
+    },
+    {
+      "slug": "tutorials/tinker",
+      "section": "tutorials",
+      "kind": "official",
+      "officialPath": "docs-mintlify/tutorials/tinker.mdx",
+      "size": 5229,
+      "lastSeenSha": "9204c0efee8053934d69bb142fe5dde81a4b4155",
+      "translatedAtSha": null,
+      "contentSha": null,
+      "webPath": "/docs/tutorials/tinker",
+      "officialUrl": "https://docs.harborframework.com/tutorials/tinker"
     }
   ],
   "releases": []
