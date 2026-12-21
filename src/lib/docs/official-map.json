@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-20",
+  "capturedAt": "2026-12-21",
   "officialRef": "main",
-  "docsTreeSha": "b5c037049787823c6cd68e804bc84197916e56a7",
+  "docsTreeSha": "36742e1723f8266add9a302756ebaa9bfff97a02",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
