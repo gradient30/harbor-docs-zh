@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-21",
+  "capturedAt": "2026-12-22",
   "officialRef": "main",
-  "docsTreeSha": "36742e1723f8266add9a302756ebaa9bfff97a02",
+  "docsTreeSha": "4d8e77730d434efd7bc1d6fb2a8a70b87bc86e25",
   "source": "https://api.github.com/repos/harbor-framework/harbor/git/trees/main?recursive=1",
   "docs": [
     {
@@ -1637,8 +1637,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs-mintlify/tasks/network-policies.mdx",
-      "size": 20518,
-      "lastSeenSha": "fe634d05e3cb9981f017b9386fe1796bb8326e97",
+      "size": 21086,
+      "lastSeenSha": "ca75f007fcb8ef2b33ac9b47f2a8b1e487c4db6c",
       "translatedAtSha": null,
       "contentSha": null,
       "webPath": "/docs/tasks/network-policies",
